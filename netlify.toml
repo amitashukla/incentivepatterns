@@ -1,5 +1,5 @@
 [build]
-  command = "quarto render"
+  command = "./build.sh"
   publish = "_book"
 
 [build.environment]

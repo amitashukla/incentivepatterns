@@ -3,6 +3,10 @@ _book/
 .quarto/
 *.log
 
+# Temporary Quarto installation (for Netlify builds)
+quarto/
+quarto-linux-amd64.tar.gz
+
 # LaTeX build files
 *.tex
 *.aux
@@ -37,3 +41,5 @@ __pycache__/
 .Rhistory
 .RData
 .Rproj.user/ 
+# Local Netlify folder
+.netlify
