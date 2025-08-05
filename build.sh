@@ -1,12 +1,14 @@
 #!/bin/bash
 set -e  # Exit on any error
 
-echo "🔍 Downloading and installing Quarto..."
-curl -LO https://quarto.org/download/latest/quarto-linux-amd64.tar.gz
+QUARTO_VERSION="1.5.57"
+
+echo "🔍 Downloading Quarto $QUARTO_VERSION..."
+curl -LO "https://github.com/quarto-dev/quarto-cli/releases/download/v$QUARTO_VERSION/quarto-$QUARTO_VERSION-linux-amd64.tar.gz"
 
 echo "📦 Extracting Quarto..."
 mkdir -p quarto
-tar -xzf quarto-linux-amd64.tar.gz -C quarto --strip-components=1
+tar -xzf "quarto-$QUARTO_VERSION-linux-amd64.tar.gz" -C quarto --strip-components=1
 
 echo "🔧 Setting up PATH..."
 export PATH=$PWD/quarto/bin:$PATH

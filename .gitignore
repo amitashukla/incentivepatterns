@@ -5,7 +5,7 @@ _book/
 
 # Temporary Quarto installation (for Netlify builds)
 quarto/
-quarto-linux-amd64.tar.gz
+quarto-*.tar.gz
 
 # LaTeX build files
 *.tex
