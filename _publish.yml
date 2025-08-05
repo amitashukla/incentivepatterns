@@ -1,0 +1,4 @@
+- source: project
+  netlify:
+    - id: 682a0f1d-9224-4372-84da-38cd07e2e262
+      url: 'https://lambent-basbousa-e7ba95.netlify.app'

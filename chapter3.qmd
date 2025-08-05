@@ -1,0 +1,11 @@
+# Chapter 3 {@sec-incentive-diagrams}
+
+Here's[^1] a discussion of force diagrams as used in physics. 
+
+See @knuth84 for additional discussion of literate programming.[^longnote]
+
+See @meadows2008 for systems primer. 
+See @simon1947 for admin behavior.
+
+[^1]: Here is the footnote.
+[^longnote]: Here's one with multiple blocks.

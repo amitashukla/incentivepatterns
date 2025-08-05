@@ -1,0 +1,11 @@
+# Preface {.unnumbered}
+
+
+This book is intended for anyone who designs systems within which people interact. You may be a product manager, policy maker, community leader, or simply someone who wants to be more deliberate in your interactions with others. 
+
+It introduces the framework of **incentive systems** and offers practical case studies and advice for changing the structure of existing incentive systems. 
+
+See @sec-howtouse for more information. 
+
+For related resources, check the References page.
+

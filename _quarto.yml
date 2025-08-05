@@ -1,0 +1,34 @@
+project:
+  type: book
+
+website:
+  google-analytics: "G-LP5PD92H0P"
+  comments: 
+      hypothesis:
+        theme: clean
+        openSidebar: false
+book:
+  title: "Incentive Patterns"
+  author: "Amita Shukla"
+  date: "3/31/2022"
+  chapters:
+    - index.qmd
+    - incentivesys.qmd
+    - intro.qmd
+    - howitworks.qmd
+    - chapter3.qmd
+    - summary.qmd
+    - references.qmd
+  comments:
+    hypothesis: true
+
+
+bibliography: references.bib
+
+format:
+  html:
+    theme: 
+      light: [flatly, light.scss]
+      dark: [darkly, dark.scss]
+  pdf:
+    documentclass: scrreprts

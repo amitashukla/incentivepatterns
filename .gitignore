@@ -1,0 +1,39 @@
+# Quarto build outputs
+_book/
+.quarto/
+*.log
+
+# LaTeX build files
+*.tex
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.toc
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (if using Jupyter notebooks)
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# R (if using R chunks)
+.Rhistory
+.RData
+.Rproj.user/ 
