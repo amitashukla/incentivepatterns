@@ -16,7 +16,7 @@ export PATH=$PWD/quarto/bin:$PATH
 echo "✅ Verifying Quarto installation..."
 quarto --version
 
-echo "🏗️  Building Quarto book..."
-quarto render
+echo "🏗️  Building Quarto book (HTML only for web deployment)..."
+quarto render --to html
 
 echo "🎉 Build completed successfully!" 
